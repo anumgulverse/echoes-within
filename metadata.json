@@ -1,0 +1,6 @@
+{
+  "name": "Echoes Within",
+  "description": "Where thoughts become stories, and stories find a voice. A multilingual digital literature experience in English, Urdu, Punjabi (Shahmukhi), and Pashto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
